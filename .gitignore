@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Số liệu thật của dự án: KHÔNG đưa lên GitHub công khai
+du-lieu-rieng/
+*.private.*
+ket_qua_gian_dai*.xlsx
+goi_hien_truong*.json
+goi-*.json
+nhap_lieu*.xlsx
+# ngoại lệ: dữ liệu mẫu giả lập
+!hien-truong/goi-mau.json
+!tinh-toan/du-lieu-mau/goi-mau.json
+!tinh-toan/du-lieu-mau/nhap_lieu_mau.xlsx

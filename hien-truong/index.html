@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Căng kéo cáp DƯL - hiện trường</title>
+  <meta name="theme-color" content="#0b5cab">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Căng kéo cáp dự ứng lực</h1>
+    <div id="trang-thai-goi">Chưa nạp gói dữ liệu</div>
+  </header>
+  <main>
+    <section id="nap" class="the">
+      <label class="nut">Nạp gói dữ liệu (.json)
+        <input type="file" id="file-goi" accept=".json,application/json" hidden>
+      </label>
+      <button id="dung-mau" type="button" class="nut phu">Dùng gói mẫu</button>
+      <p class="ghi-chu">Gói do văn phòng tạo từ chương trình tính. Số liệu chỉ lưu trên máy này (trình duyệt), không gửi đi đâu.</p>
+      <p id="loi" class="loi" role="alert"></p>
+    </section>
+
+    <section id="chon" class="the" hidden>
+      <label for="tim">Chọn bó cáp</label>
+      <input id="tim" type="search" placeholder="Gõ để lọc tên bó..." autocomplete="off">
+      <select id="chon-bo" aria-label="Chọn bó cáp"></select>
+    </section>
+
+    <section id="thong-tin" class="the" hidden></section>
+
+    <section id="nhap-meta" class="the" hidden>
+      <div class="luoi-nhap">
+        <label>Ngày đo <input id="meta-ngay" type="date"></label>
+        <label>Người đo <input id="meta-nguoi" type="text" autocomplete="off"></label>
+      </div>
+      <label>Ghi chú <input id="meta-ghichu" type="text" autocomplete="off"></label>
+    </section>
+
+    <section id="vung-bang" class="the cuon" hidden></section>
+    <section id="tom-tat" hidden></section>
+
+    <section id="hanh-dong" class="the" hidden>
+      <button id="luu-ket-qua" type="button" class="nut">Lưu kết quả</button>
+      <button id="tai-csv" type="button" class="nut phu">Tải CSV</button>
+      <button id="in" type="button" class="nut phu">In</button>
+      <button id="xoa" type="button" class="nut nguy">Xóa số đã nhập</button>
+    </section>
+
+    <section id="lich-su" class="the" hidden>
+      <h3>Lịch sử đã lưu của bó này</h3>
+      <ul id="ds-luu"></ul>
+    </section>
+  </main>
+  <footer>Kết quả chỉ để so sánh với số lý thuyết, quyết định cuối cùng theo hồ sơ thiết kế và giám sát.</footer>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
